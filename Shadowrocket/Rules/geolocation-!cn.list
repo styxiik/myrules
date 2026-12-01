@@ -847,8 +847,8 @@ DOMAIN-SUFFIX,aws
 DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,amazon
-DOMAIN-SUFFIX,jetbrains.ru
-DOMAIN-SUFFIX,tibetsupportgroup.org
+DOMAIN-SUFFIX,jetbrains.org
+DOMAIN-SUFFIX,okx.cab
 DOMAIN-SUFFIX,12joursdecadeauxdeitunes.com
 DOMAIN-SUFFIX,12vpn.com
 DOMAIN-SUFFIX,12vpn.net
@@ -2118,6 +2118,7 @@ DOMAIN-SUFFIX,ziggo.nl
 DOMAIN-SUFFIX,zibacity.com
 DOMAIN-SUFFIX,zi.media
 DOMAIN-SUFFIX,zhuzhushipin-app.com
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at
@@ -4862,7 +4863,7 @@ DOMAIN-SUFFIX,bmw-motorrad.rs
 DOMAIN-SUFFIX,bmw-motorrad.ru
 DOMAIN-SUFFIX,bmw-motorrad.sa
 DOMAIN-SUFFIX,bmw-motorrad.se
-DOMAIN-SUFFIX,bmw-motorrad.si
+DOMAIN-SUFFIX,jira.com
 DOMAIN-SUFFIX,bmw-motorrad.sk
 DOMAIN-SUFFIX,bmw-motorrad.sv
 DOMAIN-SUFFIX,bmw-motorrad.tw
@@ -5924,7 +5925,7 @@ DOMAIN-SUFFIX,cdn77.org
 DOMAIN-SUFFIX,cdnblackmyth.club
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,cdnjs.com
-DOMAIN-SUFFIX,cdnlab.live
+DOMAIN-SUFFIX,jitsi.org
 DOMAIN-SUFFIX,cdnmail.ru
 DOMAIN-SUFFIX,cdnmhws.cc
 DOMAIN-SUFFIX,cdnmhwscc.vip
@@ -13118,7 +13119,7 @@ DOMAIN-SUFFIX,infinitetoons.com
 DOMAIN-SUFFIX,infinitetube.com
 DOMAIN-SUFFIX,infinityward.com
 DOMAIN-SUFFIX,influencersgonewild.com
-DOMAIN-SUFFIX,jitouch.com
+DOMAIN-SUFFIX,info-graf.fr
 DOMAIN-SUFFIX,infocert.digital
 DOMAIN-SUFFIX,infocert.it
 DOMAIN-SUFFIX,xiaomiflash.com
@@ -14009,8 +14010,8 @@ DOMAIN-SUFFIX,jetbrains.cloud
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,jetbrains.dev
 DOMAIN-SUFFIX,jetbrains.net
-DOMAIN-SUFFIX,jetbrains.org
 DOMAIN-SUFFIX,000webhost.com
+DOMAIN-SUFFIX,jetbrains.ru
 DOMAIN-SUFFIX,jetbrains.space
 DOMAIN-SUFFIX,jetbrains.team
 DOMAIN-SUFFIX,jetfuelapp.com
@@ -14046,10 +14047,10 @@ DOMAIN-SUFFIX,jinrizhiyi.news
 DOMAIN-SUFFIX,jintian.net
 DOMAIN-SUFFIX,jinx.com
 DOMAIN-SUFFIX,jira-tcsbank.ru
-DOMAIN-SUFFIX,jira.com
-DOMAIN-SUFFIX,info-graf.fr
+DOMAIN-SUFFIX,bmw-motorrad.si
 DOMAIN-SUFFIX,12diasderegalosdeitunes.pe
-DOMAIN-SUFFIX,visaeverywhereshop.com
+DOMAIN-SUFFIX,cdnlab.live
+DOMAIN-SUFFIX,jiuse.ai
 DOMAIN-SUFFIX,xbox360.eu
 DOMAIN-SUFFIX,jiuse.icu
 DOMAIN-SUFFIX,jiuse.io
@@ -18111,7 +18112,7 @@ DOMAIN-SUFFIX,okx-dns.com
 DOMAIN-SUFFIX,okx-dns1.com
 DOMAIN-SUFFIX,okx-dns2.com
 DOMAIN-SUFFIX,okx.ac
-DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,jitouch.com
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,whitesaas.com
 DOMAIN-SUFFIX,older-women-movies.com
@@ -23169,7 +23170,7 @@ DOMAIN-SUFFIX,tibetpolicy.eu
 DOMAIN-SUFFIX,vpnhub.com
 DOMAIN-SUFFIX,tibetsociety.com
 DOMAIN-SUFFIX,tibetsun.com
-DOMAIN-SUFFIX,jitsi.org
+DOMAIN-SUFFIX,tibetsupportgroup.org
 DOMAIN-SUFFIX,tibetswiss.ch
 DOMAIN-SUFFIX,tibettelegraph.com
 DOMAIN-SUFFIX,tibettimes.net
@@ -24623,7 +24624,7 @@ DOMAIN-SUFFIX,visaeurope.at
 DOMAIN-SUFFIX,visaeurope.ch
 DOMAIN-SUFFIX,visaeurope.lu
 DOMAIN-SUFFIX,visaeurope.si
-DOMAIN-SUFFIX,jiuse.ai
+DOMAIN-SUFFIX,visaeverywhereshop.com
 DOMAIN-SUFFIX,visafintechfasttrack.com
 DOMAIN-SUFFIX,visafulfillment.com
 DOMAIN-SUFFIX,visagiftcard.us

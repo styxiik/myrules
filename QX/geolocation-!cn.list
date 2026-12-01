@@ -847,8 +847,8 @@ host-suffix, aws
 host-suffix, apple
 host-suffix, android
 host-suffix, amazon
-host-suffix, jetbrains.ru
-host-suffix, tibetsupportgroup.org
+host-suffix, jetbrains.org
+host-suffix, okx.cab
 host-suffix, 12joursdecadeauxdeitunes.com
 host-suffix, 12vpn.com
 host-suffix, 12vpn.net
@@ -2118,6 +2118,7 @@ host-suffix, ziggo.nl
 host-suffix, zibacity.com
 host-suffix, zi.media
 host-suffix, zhuzhushipin-app.com
+host-suffix, alibabacloudsso.com
 host-suffix, alicloud.com
 host-suffix, alienware.ae
 host-suffix, alienware.at
@@ -4862,7 +4863,7 @@ host-suffix, bmw-motorrad.rs
 host-suffix, bmw-motorrad.ru
 host-suffix, bmw-motorrad.sa
 host-suffix, bmw-motorrad.se
-host-suffix, bmw-motorrad.si
+host-suffix, jira.com
 host-suffix, bmw-motorrad.sk
 host-suffix, bmw-motorrad.sv
 host-suffix, bmw-motorrad.tw
@@ -5924,7 +5925,7 @@ host-suffix, cdn77.org
 host-suffix, cdnblackmyth.club
 host-suffix, cdninstagram.com
 host-suffix, cdnjs.com
-host-suffix, cdnlab.live
+host-suffix, jitsi.org
 host-suffix, cdnmail.ru
 host-suffix, cdnmhws.cc
 host-suffix, cdnmhwscc.vip
@@ -13118,7 +13119,7 @@ host-suffix, infinitetoons.com
 host-suffix, infinitetube.com
 host-suffix, infinityward.com
 host-suffix, influencersgonewild.com
-host-suffix, jitouch.com
+host-suffix, info-graf.fr
 host-suffix, infocert.digital
 host-suffix, infocert.it
 host-suffix, xiaomiflash.com
@@ -14009,8 +14010,8 @@ host-suffix, jetbrains.cloud
 host-suffix, jetbrains.com
 host-suffix, jetbrains.dev
 host-suffix, jetbrains.net
-host-suffix, jetbrains.org
 host-suffix, 000webhost.com
+host-suffix, jetbrains.ru
 host-suffix, jetbrains.space
 host-suffix, jetbrains.team
 host-suffix, jetfuelapp.com
@@ -14046,10 +14047,10 @@ host-suffix, jinrizhiyi.news
 host-suffix, jintian.net
 host-suffix, jinx.com
 host-suffix, jira-tcsbank.ru
-host-suffix, jira.com
-host-suffix, info-graf.fr
+host-suffix, bmw-motorrad.si
 host-suffix, 12diasderegalosdeitunes.pe
-host-suffix, visaeverywhereshop.com
+host-suffix, cdnlab.live
+host-suffix, jiuse.ai
 host-suffix, xbox360.eu
 host-suffix, jiuse.icu
 host-suffix, jiuse.io
@@ -18111,7 +18112,7 @@ host-suffix, okx-dns.com
 host-suffix, okx-dns1.com
 host-suffix, okx-dns2.com
 host-suffix, okx.ac
-host-suffix, okx.cab
+host-suffix, jitouch.com
 host-suffix, okx.com
 host-suffix, whitesaas.com
 host-suffix, older-women-movies.com
@@ -23169,7 +23170,7 @@ host-suffix, tibetpolicy.eu
 host-suffix, vpnhub.com
 host-suffix, tibetsociety.com
 host-suffix, tibetsun.com
-host-suffix, jitsi.org
+host-suffix, tibetsupportgroup.org
 host-suffix, tibetswiss.ch
 host-suffix, tibettelegraph.com
 host-suffix, tibettimes.net
@@ -24623,7 +24624,7 @@ host-suffix, visaeurope.at
 host-suffix, visaeurope.ch
 host-suffix, visaeurope.lu
 host-suffix, visaeurope.si
-host-suffix, jiuse.ai
+host-suffix, visaeverywhereshop.com
 host-suffix, visafintechfasttrack.com
 host-suffix, visafulfillment.com
 host-suffix, visagiftcard.us

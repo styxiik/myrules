@@ -47,7 +47,6 @@ host, api.viu.now.com
 host, apkmirror.disqus.com
 host, apl-hamivideo.cdn.hinet.net
 host, apple-tv-plus-press.apple.com
-host, apple.com.akadns.net
 host, appleworldwidedeveloper.hb-api.omtrdc.net
 host, appleworldwidedeveloper.sc.omtrdc.net
 host, appsgenaiserver-pa.clients.google.com
@@ -99,7 +98,6 @@ host, clients1.google.com
 host, cloudaicompanion.googleapis.com
 host, cloudcode-pa.googleapis.com
 host, cloudsync-prod.s3.amazonaws.com
-host, configuration-lb.ls-apple.com.akadns.net
 host, copilot-proxy.githubusercontent.com
 host, copilot-telemetry-service.githubusercontent.com
 host, copilot-telemetry.githubusercontent.com
@@ -412,7 +410,6 @@ host, psg-int-eastus.cloudapp.net
 host, pubg1.battleye.com
 host, public-us-pingsx.api.clonoth.com
 host, publicca.googleapis.com
-host, push-apple.com.akadns.net
 host, pvr-hamivideo.cdn.hinet.net
 host, q676790b.pmhcjk.com
 host, qualcomm.sc.omtrdc.net
@@ -765,7 +762,6 @@ host, wwis-dubc1-vip96.adobe.com
 host, wwis-dubc1-vip97.adobe.com
 host, wwis-dubc1-vip98.adobe.com
 host, wwis-dubc1-vip99.adobe.com
-host, www-cdn.icloud.com.akadns.net
 host, www.microsoft.com
 host, www.quora.com.cdn.cloudflare.net
 host, xtls.github.io

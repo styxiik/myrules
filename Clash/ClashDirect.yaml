@@ -66,6 +66,7 @@ payload:
   - DOMAIN-SUFFIX,oraclecloud.com
   # Charles Schwab + thinkorswim: website, app/API, CDN and associated official domains
   - DOMAIN-SUFFIX,schwab.com
+  - DOMAIN-SUFFIX,schwabcloud.com
   - DOMAIN-SUFFIX,schwabcdn.com
   - DOMAIN-SUFFIX,schwabapi.com
   - DOMAIN-SUFFIX,schwaballiance.com

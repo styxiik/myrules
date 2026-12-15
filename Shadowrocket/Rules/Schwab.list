@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,ameritrade.com
 IP-CIDR,162.93.0.0/16,no-resolve
 DOMAIN-SUFFIX,launchdarkly.com
 DOMAIN-SUFFIX,glance.net
+DOMAIN-SUFFIX,glance.cx
 DOMAIN,charlesschwab.data.adobedc.net
 DOMAIN,assets.adobedtm.com
 DOMAIN-SUFFIX,cnbc.com

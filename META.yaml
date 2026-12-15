@@ -96,6 +96,12 @@ proxy-groups:
     use:
       - MYOWN
 
+  - name: "Schwab-Proxy"
+    type: select
+    use:
+      - MYOWN
+    filter: '(?i)🇺🇸'
+
   - name: "Tailscale"
     type: select
     proxies:
@@ -168,6 +174,13 @@ rule-providers:
     url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list"
     interval: 86400
 
+
+  Schwab:
+    type: http
+    behavior: classical
+    path: ./ruleSet/Schwab.yaml
+    url: "https://raw.githubusercontent.com/styxiik/myrules/main/Clash/Schwab.yaml"
+    interval: 7200
 
   ClashDirect:
     type: http
@@ -336,6 +349,9 @@ rules:
   - DOMAIN,dl.google.com,PROXY
   - DOMAIN,dl.l.google.com,PROXY
   - RULE-SET,Unbreak,DIRECT,no-resolve
+
+  # Charles Schwab / thinkorswim must override generic DIRECT rules.
+  - RULE-SET,Schwab,Schwab-Proxy,no-resolve
 
   # Explicit custom rules: REJECT -> DIRECT -> PROXY
   - RULE-SET,ClashReject,REJECT,no-resolve

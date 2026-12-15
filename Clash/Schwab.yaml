@@ -17,6 +17,7 @@ payload:
   # Login, risk-control, telemetry dependencies and Adobe assets
   - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,glance.net
+  - DOMAIN-SUFFIX,glance.cx
   - DOMAIN,charlesschwab.data.adobedc.net
   - DOMAIN,assets.adobedtm.com
 

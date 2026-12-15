@@ -22,3 +22,8 @@ host-suffix, brightcove.com
 host-suffix, brightcovecdn.com
 host-suffix, boltdns.net
 host-suffix, trefis.com
+host, c.evidon.com
+host, app-analytics-services.com
+host, firebaselogging-pa.googleapis.com
+host, firebaseremoteconfig.googleapis.com
+host, firebase-settings.crashlytics.com

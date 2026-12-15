@@ -21,3 +21,8 @@ DOMAIN-SUFFIX,brightcove.com
 DOMAIN-SUFFIX,brightcovecdn.com
 DOMAIN-SUFFIX,boltdns.net
 DOMAIN-SUFFIX,trefis.com
+DOMAIN,c.evidon.com
+DOMAIN,app-analytics-services.com
+DOMAIN,firebaselogging-pa.googleapis.com
+DOMAIN,firebaseremoteconfig.googleapis.com
+DOMAIN,firebase-settings.crashlytics.com

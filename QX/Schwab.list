@@ -1,0 +1,23 @@
+# Charles Schwab / thinkorswim dedicated routing
+host-suffix, schwab.com
+host-suffix, schwabcloud.com
+host-suffix, schwabcdn.com
+host-suffix, schwabapi.com
+host-suffix, schwaballiance.com
+host-suffix, aboutschwab.com
+host-suffix, schwab.net
+host-suffix, schwab.tech
+host-suffix, thinkorswim.com
+host-suffix, tos.mx
+host-suffix, tdameritrade.com
+host-suffix, ameritrade.com
+ip-cidr, 162.93.0.0/16, no-resolve
+host-suffix, launchdarkly.com
+host-suffix, glance.net
+host, charlesschwab.data.adobedc.net
+host, assets.adobedtm.com
+host-suffix, cnbc.com
+host-suffix, brightcove.com
+host-suffix, brightcovecdn.com
+host-suffix, boltdns.net
+host-suffix, trefis.com

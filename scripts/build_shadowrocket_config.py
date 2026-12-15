@@ -402,7 +402,8 @@ def general_lines(meta: dict[str, Any], module_general: list[str]) -> list[str]:
         base.append("proxy-dns-server = " + ", ".join(proxy_ns))
     if mode == "redir-host":
         # Do not fall back to potentially poisoned system DNS for global Real-IP.
-        base.append("fallback-dns-server = https://1.0.0.1/dns-query#proxy")
+        # Use Alibaba DNS only as fallback; do not add it to the parallel primary resolver list.
+        base.append("fallback-dns-server = 223.6.6.6")
         base.append("dns-fallback-system = false")
     if mode == "redir-host":
         # Shadowrocket real-IP TUN DNS test; unlike Mihomo, it has no redir-host keyword.

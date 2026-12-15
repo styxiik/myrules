@@ -28,9 +28,9 @@ payload:
   - DOMAIN-SUFFIX,boltdns.net
   - DOMAIN-SUFFIX,trefis.com
 
-  # Optional privacy / analytics endpoints intentionally left on the default policy
-  # - DOMAIN,c.evidon.com
-  # - DOMAIN,app-analytics-services.com
-  # - DOMAIN,firebaselogging-pa.googleapis.com
-  # - DOMAIN,firebaseremoteconfig.googleapis.com
-  # - DOMAIN,firebase-settings.crashlytics.com
+  # Privacy / analytics dependencies: route with Schwab
+  - DOMAIN,c.evidon.com
+  - DOMAIN,app-analytics-services.com
+  - DOMAIN,firebaselogging-pa.googleapis.com
+  - DOMAIN,firebaseremoteconfig.googleapis.com
+  - DOMAIN,firebase-settings.crashlytics.com

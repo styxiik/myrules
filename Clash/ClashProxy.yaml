@@ -14,6 +14,7 @@ payload:
   - IP-CIDR,155.102.54.136/32
   - DOMAIN-SUFFIX,mydomain2
   - PROCESS-NAME,agy
+  - PROCESS-NAME,agy.exe
   - PROCESS-NAME,copilotapp
   - PROCESS-NAME,copilotapp.exe
   - DOMAIN-SUFFIX,googleapis.com
@@ -57,7 +58,6 @@ payload:
   - DOMAIN-SUFFIX,ocsp.pki.goog
   - DOMAIN-SUFFIX,azureedge.net
   - DOMAIN-SUFFIX,1drv.ms
-  - DOMAIN-SUFFIX,onedrive.live.com
   - DOMAIN-SUFFIX,githubusercontent.com
   - DOMAIN-SUFFIX,mozilla.org
   - DOMAIN-SUFFIX,stripe.com

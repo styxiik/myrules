@@ -294,7 +294,7 @@ def translate_meta_rule(rule: str, rule_urls: dict[str, str]) -> str | None:
     rule = rule.strip()
     if not rule:
         return None
-    if rule.startswith("SUB-RULE,"):
+    if rule.startswith(("SUB-RULE,", "PROCESS-NAME,")):
         return None
     if rule.startswith("RULE-SET,"):
         chunks = [p.strip() for p in rule.split(",")]

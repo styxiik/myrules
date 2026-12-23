@@ -14,6 +14,8 @@ payload:
   - IP-CIDR,155.102.54.136/32
   - DOMAIN-SUFFIX,mydomain2
   - PROCESS-NAME,agy
+  - PROCESS-NAME,copilotapp
+  - PROCESS-NAME,copilotapp.exe
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,msftncsi.com
   - DOMAIN-SUFFIX,www.msftconnecttest.com

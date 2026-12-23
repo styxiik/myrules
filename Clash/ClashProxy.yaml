@@ -15,6 +15,8 @@ payload:
   - DOMAIN-SUFFIX,mydomain2
   - PROCESS-NAME,agy
   - PROCESS-NAME,agy.exe
+  - PROCESS-NAME,antigravity-app
+  - PROCESS-NAME,antigravity-app.exe
   - PROCESS-NAME,copilotapp
   - PROCESS-NAME,copilotapp.exe
   - DOMAIN-SUFFIX,googleapis.com

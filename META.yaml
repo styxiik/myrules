@@ -339,6 +339,8 @@ rules:
   - RULE-SET,AI-NotCN,PROXY
   - PROCESS-NAME,agy,PROXY
   - PROCESS-NAME,agy.exe,PROXY
+  - PROCESS-NAME,antigravity-app,PROXY
+  - PROCESS-NAME,antigravity-app.exe,PROXY
   - PROCESS-NAME,copilotapp,PROXY
   - PROCESS-NAME,copilotapp.exe,PROXY
 

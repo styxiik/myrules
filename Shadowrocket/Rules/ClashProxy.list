@@ -11,6 +11,8 @@ IP-CIDR,155.102.54.135/32,no-resolve
 IP-CIDR,155.102.54.136/32,no-resolve
 DOMAIN-SUFFIX,mydomain2
 DOMAIN,PROCESS-NAME,agy
+DOMAIN,PROCESS-NAME,copilotapp
+DOMAIN,PROCESS-NAME,copilotapp.exe
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,www.msftconnecttest.com

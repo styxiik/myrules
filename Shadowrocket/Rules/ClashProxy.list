@@ -12,6 +12,8 @@ IP-CIDR,155.102.54.136/32,no-resolve
 DOMAIN-SUFFIX,mydomain2
 DOMAIN,PROCESS-NAME,agy
 DOMAIN,PROCESS-NAME,agy.exe
+DOMAIN,PROCESS-NAME,antigravity-app
+DOMAIN,PROCESS-NAME,antigravity-app.exe
 DOMAIN,PROCESS-NAME,copilotapp
 DOMAIN,PROCESS-NAME,copilotapp.exe
 DOMAIN-SUFFIX,googleapis.com

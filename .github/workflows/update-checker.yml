@@ -16,6 +16,10 @@ permissions:
   contents: write
   actions: write
 
+concurrency:
+  group: repo-main-write
+  cancel-in-progress: false
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -60,6 +64,7 @@ jobs:
         fi
 
     - name: 更新hosts
+      if: env.HOST == 'true'
       run: |
         #自建host订阅
         wget --header='Authorization: token ${{ secrets.GER_TOKEN }}' https://raw.githubusercontent.com/styxiik/hosts/main/DIY.txt
@@ -76,7 +81,8 @@ jobs:
     - name: 判断是否使用host及添加host到fake-ip
       if: env.HOST == 'false' && !cancelled()
       run: |
-        rm host.list & sed -i '1,$d' *.txt && touch host.list && echo "hosts:" >> host.list
+        rm -f host.list
+        echo "hosts:" > host.list
 
     - name: 合并自定义host
       run: |
@@ -109,9 +115,16 @@ jobs:
 
     - name: 更新fake-ip
       if: steps.fakeip.outputs.fakeornot == 'true' && !cancelled()
+      shell: bash
       run: |
         wget https://raw.githubusercontent.com/vernesong/OpenClash/master/luci-app-openclash/root/etc/openclash/custom/openclash_custom_fake_filter.list && mv openclash_custom_fake_filter.list default.fake
-        awk -F "[ ]+" '!a[$2]++{print "+."$2}' > "host.fake" *.txt
+        shopt -s nullglob
+        txts=(*.txt)
+        if [ ${#txts[@]} -gt 0 ]; then
+          awk -F "[ ]+" '!a[$2]++{print "+."$2}' "${txts[@]}" > "host.fake"
+        else
+          : > "host.fake"
+        fi
         cat *.fake > fake.list
         #自定义fake-ip：长期数据统一维护在 Custom/fake-ip-filter.list
         cat Custom/fake-ip-filter.list >> fake.list
@@ -160,45 +173,26 @@ jobs:
 
     - name: 更新googleip
       run: |
-        wget -O googleraw.txt https://www.gstatic.com/ipranges/goog.json
-        grep -o -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}/[0-9]{1,2}' googleraw.txt > googleip.goog
-        grep -Po '[\w:]+:+[\w:]+/[0-9]{1,2}' googleraw.txt > googleip6.goog
-        # QX
-        cp *.goog ./QX
-        sed -i '/^[  ]*$/d' ./QX/*.goog
-        sed -i 's/^/ip6-cidr, /g' ./QX/googleip6.goog
-        sed -i 's/^/ip-cidr, /g' ./QX/googleip.goog
-        cat ./QX/*.goog > ./QX/googleip.txt
-        rm -f ./QX/*.goog
-        # Clash
-        cat *.goog > googleip.txt
-        sed -i 's/^/  - '"'"'/g' googleip.txt
-        sed -i 's/$/'"'"'/g' googleip.txt
-        sed -i '1i\payload:' googleip.txt
-        rm -f *.goog
-        rm -f ./googleraw.txt
-        mv -f googleip.txt ./Clash
+        wget -O googleraw.json https://www.gstatic.com/ipranges/goog.json
+        python3 - <<'PY'
+        import json
+        from pathlib import Path
 
-    - name: 更新cloudfrontip
-      run: |
-        wget https://ip-ranges.amazonaws.com/ip-ranges.json
-        grep -o -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}/[0-9]{1,2}' ip-ranges.json > cft4.cft
-        grep -Po '[\w:]+:+[\w:]+/[0-9]{1,2}' ip-ranges.json > cft6.cft
-        # QX
-        cp *.cft ./QX
-        sed -i '/^[  ]*$/d' ./QX/*.cft
-        sed -i 's/^/ip6-cidr, /g' ./QX/cft6.cft
-        sed -i 's/^/ip-cidr, /g' ./QX/cft4.cft
-        cat ./QX/*.cft > ./QX/cft.txt
-        rm -f ./QX/*.cft
-        # Clash
-        cat *.cft > cft.txt
-        sed -i 's/^/  - '"'"'/g' cft.txt
-        sed -i 's/$/'"'"'/g' cft.txt
-        sed -i '1i\payload:' cft.txt
-        rm -f *.cft
-        rm -f ./ip-ranges.json
-        mv -f cft.txt ./Clash
+        data = json.loads(Path("googleraw.json").read_text(encoding="utf-8"))
+        v4, v6 = [], []
+        for entry in data.get("prefixes", []):
+            if "ipv4Prefix" in entry:
+                v4.append(entry["ipv4Prefix"])
+            elif "ipv6Prefix" in entry:
+                v6.append(entry["ipv6Prefix"])
+
+        qx_lines = [f"ip-cidr, {cidr}" for cidr in v4] + [f"ip6-cidr, {cidr}" for cidr in v6]
+        Path("QX/googleip.txt").write_text("\n".join(qx_lines) + "\n", encoding="utf-8")
+
+        clash_lines = ["payload:"] + [f"  - '{cidr}'" for cidr in v4 + v6]
+        Path("Clash/googleip.txt").write_text("\n".join(clash_lines) + "\n", encoding="utf-8")
+        PY
+        rm -f googleraw.json
 
     - name: 注入文件
       run: |
@@ -207,7 +201,7 @@ jobs:
         sed -i ${last}',$d' META.yaml
         sed -i '$a\  use-hosts: true' META.yaml
         cat final.list >> META.yaml
-        rm -f *.list & rm -f *.host & rm -f *.txt & rm -f *.fake & rm -f *.cf & rm -f *.goog
+        rm -f *.list *.host *.txt *.fake *.cf *.goog
 
     - name: Delete old workflow runs
       continue-on-error: true

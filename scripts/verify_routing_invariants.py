@@ -67,3 +67,16 @@ for subnet in cf_tunnel_edges:
     require(f"{qx_kind}, {subnet}, direct, no-resolve" in local, "QX Tunnel direct " + subnet)
     require(rules.index(direct_rule) < rules.index("RULE-SET,https://raw.githubusercontent.com/styxiik/myrules/main/Shadowrocket/Rules/cfip.list,PROXY"), "Shadowrocket Tunnel priority " + subnet)
 print("Cloudflare Tunnel IPv4/IPv6 DIRECT priority OK")
+
+for rule_file in sorted((ROOT / "Shadowrocket/Rules").glob("*.list")):
+    content = rule_file.read_text(encoding="utf-8")
+    require("DOMAIN,PROCESS-NAME," not in content, f"invalid PROCESS-NAME conversion in {rule_file.name}")
+
+ns_policy = (meta.get("dns") or {}).get("nameserver-policy") or {}
+require(
+    any(
+        "geolocation-!cn" in str(k) and "Schwab" in str(k) and "ClashProxy" in str(k)
+        for k in ns_policy
+    ),
+    "Mihomo nameserver-policy missing Schwab/ClashProxy",
+)

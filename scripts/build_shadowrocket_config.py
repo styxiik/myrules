@@ -148,6 +148,8 @@ def convert_provider_item(item: str, behavior: str, force_no_resolve: bool) -> s
         return ""
 
     head = item.split(",", 1)[0].upper()
+    if head == "PROCESS-NAME":
+        return ""
     if head in RULE_PREFIXES or head == "NETWORK":
         return normalize_typed_rule(item, force_no_resolve)
 

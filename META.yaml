@@ -420,7 +420,7 @@ dns:
       - tls://1.12.12.12
       - https://120.53.53.53/dns-query
       - tls://120.53.53.53
-    "rule-set:geolocation-!cn":
+    "rule-set:Schwab,ClashProxy,AI-NotCN,gfw,cryptocurrency,google,greatfire,geolocation-!cn":
       - "https://1.1.1.1/dns-query#DNS-PROXY"
       - "https://8.8.8.8/dns-query#DNS-PROXY"
       - "tls://8.8.4.4:853#DNS-PROXY"

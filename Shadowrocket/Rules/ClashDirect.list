@@ -17,7 +17,6 @@ IP-CIDR6,fc00::/7,no-resolve
 IP-CIDR6,fe80::/10,no-resolve
 IP-CIDR,47.246.0.0/16,no-resolve
 IP-CIDR,47.251.75.0/24,no-resolve
-DOMAIN,PROCESS-NAME,qbittorrent.exe
 DOMAIN-SUFFIX,waditu.com
 DOMAIN-SUFFIX,mydomain1
 DOMAIN-SUFFIX,office.net
@@ -41,7 +40,6 @@ DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,bn1305.storage.live.com
-DOMAIN,PROCESS-NAME,OneDrive.exe
 DOMAIN,api.onedrive.com
 DOMAIN,outlook.office365.com
 DOMAIN-SUFFIX,grammarly.com

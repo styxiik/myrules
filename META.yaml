@@ -182,13 +182,6 @@ rule-providers:
     interval: 7200
 
 
-  reject:
-    type: http
-    behavior: domain
-    url: "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt"
-    path: ./ruleset/reject.yaml
-    interval: 86400
-
   private:
     type: http
     behavior: domain
@@ -352,8 +345,7 @@ rules:
   - RULE-SET,ClashDirect,DIRECT,no-resolve
   - RULE-SET,ClashProxy,PROXY,no-resolve
 
-  # Generic domain rules: REJECT -> DIRECT -> PROXY
-  # - RULE-SET,reject,REJECT,no-resolve
+  # Generic domain rules: privacy protection -> DIRECT
   - RULE-SET,private,DIRECT,no-resolve
   - RULE-SET,icloud,DIRECT,no-resolve
   - RULE-SET,apple,DIRECT,no-resolve

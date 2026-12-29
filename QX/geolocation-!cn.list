@@ -19718,6 +19718,7 @@ host-suffix, regex101.com
 host-suffix, regiongold.com
 host-suffix, registerhulu.com
 host-suffix, registeridm.com
+host-suffix, regprivate.ru
 host-suffix, reiporno.com
 host-suffix, relap.mail.ru
 host-suffix, relateiq.com
@@ -21689,6 +21690,7 @@ host-suffix, steelbrick.com
 host-suffix, steemit.com
 host-suffix, steezylist.com
 host-suffix, steganos.com
+host-suffix, stel.com
 host-suffix, stellasora.global
 host-suffix, stellasora.jp
 host-suffix, stepdaughter.love
@@ -23565,6 +23567,7 @@ host-suffix, v2.help
 host-suffix, v2.hysteria.network
 host-suffix, v2ex.co
 host-suffix, v2ex.com
+host-suffix, v2ex.pro
 host-suffix, v2fly.org
 host-suffix, v2ph.com
 host-suffix, v2ray.com
@@ -26302,11 +26305,16 @@ host-suffix, youtube.co.hu
 host-suffix, youtube.co.id
 host-suffix, youtube.co.il
 host-suffix, youtube.co.in
+host-suffix, youtube.co.it
 host-suffix, youtube.co.jp
 host-suffix, youtube.co.ke
 host-suffix, youtube.co.kr
 host-suffix, youtube.co.ma
+host-suffix, youtube.co.me
+host-suffix, youtube.co.ni
+host-suffix, youtube.co.nl
 host-suffix, youtube.co.nz
+host-suffix, youtube.co.rs
 host-suffix, youtube.co.th
 host-suffix, youtube.co.tz
 host-suffix, youtube.co.ug
@@ -26324,6 +26332,7 @@ host-suffix, youtube.com.bo
 host-suffix, youtube.com.br
 host-suffix, youtube.com.by
 host-suffix, youtube.com.co
+host-suffix, youtube.com.cy
 host-suffix, youtube.com.do
 host-suffix, youtube.com.ec
 host-suffix, youtube.com.ee
@@ -26337,6 +26346,7 @@ host-suffix, youtube.com.hn
 host-suffix, youtube.com.hr
 host-suffix, youtube.com.jm
 host-suffix, youtube.com.jo
+host-suffix, youtube.com.kh
 host-suffix, youtube.com.kw
 host-suffix, youtube.com.lb
 host-suffix, youtube.com.lv
@@ -26369,6 +26379,7 @@ host-suffix, youtube.cr
 host-suffix, youtube.cz
 host-suffix, youtube.de
 host-suffix, youtube.dk
+host-suffix, youtube.ec
 host-suffix, youtube.ee
 host-suffix, youtube.es
 host-suffix, youtube.fi
@@ -26377,8 +26388,10 @@ host-suffix, youtube.ge
 host-suffix, youtube.gr
 host-suffix, youtube.gt
 host-suffix, youtube.hk
+host-suffix, youtube.hn
 host-suffix, youtube.hr
 host-suffix, youtube.hu
+host-suffix, youtube.id
 host-suffix, youtube.ie
 host-suffix, youtube.in
 host-suffix, youtube.iq
@@ -26389,6 +26402,7 @@ host-suffix, youtube.jp
 host-suffix, youtube.kr
 host-suffix, youtube.kz
 host-suffix, youtube.la
+host-suffix, youtube.li
 host-suffix, youtube.lk
 host-suffix, youtube.lt
 host-suffix, youtube.lu
@@ -26430,6 +26444,7 @@ host-suffix, youtube.ua
 host-suffix, youtube.ug
 host-suffix, youtube.uy
 host-suffix, youtube.vn
+host-suffix, youtubebrandcast.com
 host-suffix, youtubecisco.com
 host-suffix, youtubeeducation.com
 host-suffix, youtubefanfest.com
@@ -26442,6 +26457,8 @@ host-suffix, youtubego.id
 host-suffix, youtubego.in
 host-suffix, youtubekids.com
 host-suffix, youtubemobilesupport.com
+host-suffix, youtubemusic.com
+host-suffix, youtubetv.com
 host-suffix, youversion.com
 host-suffix, youversionapi.com
 host-suffix, youwin.com
@@ -26877,6 +26894,7 @@ host, ntppool2.time.nl
 host, o1158394.ingest.us.sentry.io
 host, o207216.ingest.sentry.io
 host, o207216.ingest.us.sentry.io
+host, o30969.ingest.us.sentry.io
 host, o33249.ingest.sentry.io
 host, o33249.ingest.us.sentry.io
 host, o4504926511693824.ingest.sentry.io

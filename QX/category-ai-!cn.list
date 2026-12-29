@@ -175,6 +175,7 @@ host-suffix, searchgpt.com
 host-suffix, sider.ai
 host-suffix, sora.com
 host-suffix, spicywriter.com
+host-suffix, stitch.google.com
 host-suffix, stitch.withgoogle.com
 host-suffix, suno.ai
 host-suffix, suno.com
@@ -249,5 +250,6 @@ host, production-copilot-host-westus.webpubsub.azure.com
 host, production-openaicom-storage.azureedge.net
 host, robinfrontend-pa.googleapis.com
 host, servd-anthropic-website.b-cdn.net
+host, stitch.googleapis.com
 host, webchannel-alkalimakersuite-pa.clients.google.com
 host, webchannel-alkalimakersuite-pa.clients6.google.com

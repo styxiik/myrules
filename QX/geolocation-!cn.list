@@ -920,9 +920,12 @@ host-suffix, adpl.org.hk
 host-suffix, adporn.cc
 host-suffix, adpornu.xyz
 host-suffix, ads-api.duolingo.com
+host-suffix, ads-api.tiktok.com
 host-suffix, ads-pixiv.net
+host-suffix, ads-sg.tiktok.com
 host-suffix, ads-twitter.com
 host-suffix, ads.sber.ru
+host-suffix, ads.tiktok.com
 host-suffix, ads.viqeo.tv
 host-suffix, ads.yahoo.com
 host-suffix, ads.yandex.ru
@@ -1732,6 +1735,7 @@ host-suffix, analscreen.com
 host-suffix, analtime.org
 host-suffix, analvids.com
 host-suffix, analytics-alv.google.com
+host-suffix, analytics-sg.tiktok.com
 host-suffix, analytics.cloud.unity3d.com
 host-suffix, analytics.facebook.com
 host-suffix, analytics.tiktok.com
@@ -2243,6 +2247,7 @@ host-suffix, applexpo.net
 host-suffix, applezh.com
 host-suffix, applf.com
 host-suffix, applfe.com
+host-suffix, applicationinsights.azure.com
 host-suffix, applicationinsights.io
 host-suffix, applicationinsights.net
 host-suffix, applle.com
@@ -12400,7 +12405,6 @@ host-suffix, imtagram.com
 host-suffix, imtintl.com
 host-suffix, imzog.com
 host-suffix, in-bank.ru
-host-suffix, in.applicationinsights.azure.com
 host-suffix, inaporn.com
 host-suffix, inasian.club
 host-suffix, inbox.ru
@@ -12563,6 +12567,7 @@ host-suffix, instgram.com
 host-suffix, institut-tibetain.org
 host-suffix, instituteofwar.org
 host-suffix, insuyo.xyz
+host-suffix, int-azure-api.net
 host-suffix, intagram.com
 host-suffix, intagrm.com
 host-suffix, intc.com
@@ -16421,6 +16426,7 @@ host-suffix, namethatporn.com
 host-suffix, namethatpornad.com
 host-suffix, namu.wiki
 host-suffix, nan-net.com
+host-suffix, nano.org
 host-suffix, nanopool.org
 host-suffix, nantobank.co.jp
 host-suffix, nanyang.com
@@ -21618,6 +21624,7 @@ host-suffix, starlink.com
 host-suffix, starott.com
 host-suffix, starp2p.com
 host-suffix, starplus.com
+host-suffix, starrails.com
 host-suffix, starship-ent.com
 host-suffix, starsze.icu
 host-suffix, start.com
@@ -23511,6 +23518,7 @@ host-suffix, ustream.tv
 host-suffix, usvimosquito.com
 host-suffix, usvimosquitoproject.com
 host-suffix, utdstc.com
+host-suffix, utopia.cool
 host-suffix, utopianpal.com
 host-suffix, uug22.com
 host-suffix, uug23.com
@@ -24227,6 +24235,7 @@ host-suffix, vmwsalesrewards.com
 host-suffix, vmwservices.com
 host-suffix, vmwxw.com
 host-suffix, vnanchoi.ca
+host-suffix, vneshtbank.ru
 host-suffix, vnet.link
 host-suffix, vnware.net
 host-suffix, voa.gov
@@ -24991,6 +25000,7 @@ host-suffix, wilsoncenter.org
 host-suffix, wimpmusic.com
 host-suffix, windows
 host-suffix, windows-int.net
+host-suffix, windows-ppe.net
 host-suffix, windows.com
 host-suffix, windows.net
 host-suffix, windows.nl
@@ -26746,6 +26756,7 @@ host, adblogger.vk.ru
 host, adeventtracker.spotify.com
 host, adfstat.yandex.ru
 host, adobeereg.com
+host, ads-api.twitter.com
 host, ads-gate.wildberries.ru
 host, ads-img.mozilla.org
 host, ads-integration.rustore.ru
@@ -26835,7 +26846,6 @@ host, courses.myecnu.org
 host, crl.versign.net
 host, databank.worldbank.org
 host, datarouter.apps.netherrealm.com
-host, dc.applicationinsights.azure.com
 host, dc.services.visualstudio.com
 host, deribit.cdn.prismic.io
 host, deutschewelle.h-cdn.com
@@ -26864,7 +26874,6 @@ host, informer.yandex.ru
 host, licdn.cn.cdn20.com
 host, link.theplatform.com
 host, live-patreon-marketing.pantheonsite.io
-host, live.applicationinsights.azure.com
 host, log.strm.yandex.ru
 host, loyalnost-adv.ozon.ru
 host, marketing-info.wildberries.ru
@@ -26956,6 +26965,8 @@ host, stats.dev.telega.info
 host, stats.rustore.ru
 host, stats.telega.info
 host, stats.vk-portal.net
+host, stats.wordpress.com
+host, stats.wp.com
 host, stdtime.gov.hk
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 host, supercell.helpshift.com
